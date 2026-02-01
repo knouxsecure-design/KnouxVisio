@@ -1,0 +1,35 @@
+/* Sample CSS file */
+.header {
+  background-color: #00f2fe;
+  padding: 20px;
+  margin: 0;
+  border: 1px solid #ff0055;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Complex selector */
+.header nav ul li a:hover,
+.header nav ul li a:focus,
+.header nav ul li a:active {
+  color: #00ff9d;
+  text-decoration: underline;
+}
+
+/* Unused CSS rule */
+.unused-class {
+  display: none;
+}
+
+/* Magic numbers in CSS */
+.button {
+  height: 46px;
+  width: 120px;
+  font-size: 16px;
+  line-height: 1.5;
+}
